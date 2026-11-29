@@ -223,6 +223,19 @@ check( 'vinnsla: gens 1 and 2 untouched', array( $byk[1], $byk[2] ), array( $kyn
 $m2 = Nofn::in_progress( $m['kynslodir'] );
 check( 'vinnsla: second run changes nothing', array( $m2['notes'], $m2['headings'], $m2['kynslodir'] ), array( 0, 0, $m['kynslodir'] ) );
 
+// --- data version 12: all names final; the marks above come off, the owner's own text stays
+$f   = Nofn::confirmed( $m['kynslodir'] );
+$byf = array_column( $f['kynslodir'], null, 'kynslod' );
+check( 'endanleg: gens 3-9 changed', $f['changed'], 7 );
+check( 'endanleg: gen 3 heading plain like gens 1-2, note gone', array( $byf[3]['heiti_html'], $byf[3]['skyring_html'] ), array( 'Þriðja kynslóð', '' ) );
+check( 'endanleg: gen 4 heading and its "í vinnslu" note', array( $byf[4]['heiti_html'], $byf[4]['skyring_html'] ), array( 'Fjórða kynslóð', '' ) );
+check( 'endanleg: gen 9 heading and note', array( $byf[9]['heiti_html'], $byf[9]['skyring_html'] ), array( 'Níunda kynslóð', '' ) );
+check( 'endanleg: the owner\'s own note kept', array( $byf[8]['heiti_html'], $byf[8]['skyring_html'] ), array( 'Áttunda kynslóð', 'Eigin skýring.' ) );
+check( 'endanleg: gens 1 and 2 untouched', array( $byf[1], $byf[2] ), array( $byk[1], $byk[2] ) );
+$odd = array( array( 'kynslod' => 5, 'akkeri' => 'x', 'heiti_html' => '<strong>Fimmta</strong> kynslóð (óstaðfest)', 'skyring_html' => '<em>Nöfnin koma 2027.</em>' ) );
+check( 'endanleg: another heading only loses the mark, another note is kept', Nofn::confirmed( $odd )['kynslodir'][0], array( 'kynslod' => 5, 'akkeri' => 'x', 'heiti_html' => '<strong>Fimmta</strong> kynslóð', 'skyring_html' => '<em>Nöfnin koma 2027.</em>' ) );
+check( 'endanleg: second run changes nothing', Nofn::confirmed( $f['kynslodir'] )['changed'], 0 );
+
 // --- the bundled decisions file against the real data: what a new install gets
 $rows     = json_decode( file_get_contents( __DIR__ . '/../features/ordsifjar/data/nofn-2026.json' ), true );
 $national = array_column( json_decode( file_get_contents( __DIR__ . '/../features/ordsifjar/data/national.json' ), true ), null, 'numer' );

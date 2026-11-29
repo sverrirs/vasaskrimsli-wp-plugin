@@ -146,7 +146,7 @@ Never release without the owner's go.
 
 The plugin does not read the Pokédex texts (`lokalisti.json` → `pokedex`) at all.
 
-**Data versions** (`Upgrade::VERSION`, now 10) change entries already on live sites. They run once, on the first
+**Data versions** (`Upgrade::VERSION`, now 12) change entries already on live sites. They run once, on the first
 wp-admin page load after an update: a backup CSV is written first, and a field changes **only where the site still
 shows the released text** (`fyrri`), so anything edited in wp-admin is kept and listed as skipped in the notice.
 
@@ -159,6 +159,11 @@ shows the released text** (`fyrri`), so anything edited in wp-admin is kept and 
   when the dict session says so.
 - `tests/run.php` applies every `breytingar-<N>.json` in order to a simulated live site and fails if any field
   would be skipped.
+- **Data version 12, names final** (owner 2026-11-29): besides `breytingar-12.json`, `Nofn::confirmed()` takes
+  " (í vinnslu)" and " (óstaðfest)" off the headings of generations 3 to 9, with the italics that marked them, and
+  empties a note that only said the names could change (`Nofn::IN_PROGRESS_NOTES`, gen 4's "áætluð útgáfa um mitt
+  ár 2027" included). Other text is kept. The headings are not in the backup CSV, so the old ones are kept in the
+  option `vs_ordsifjar_kynslodir_fyrir_12`.
 
 ### Nöfn 2026 (data versions 3 and 4, history)
 

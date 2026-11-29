@@ -201,4 +201,41 @@ final class Nofn {
 		}
 		return array( 'kynslodir' => $kynslodir, 'notes' => $notes, 'headings' => $headings );
 	}
+
+	/** Notes that only said the names were not final: NOTE, and gen 4's note from the original page. */
+	const IN_PROGRESS_NOTES = array(
+		'Nöfnin í þessari kynslóð eru í vinnslu og geta breyst.',
+		'Kynslóð fjögur er í vinnslu, áætluð útgáfa um mitt ár 2027',
+	);
+
+	/**
+	 * Data version 12 (owner 2026-11-29: every generation's names are final). Undoes in_progress() and the
+	 * original page's "(óstaðfest)" on generations 3 to 9: the heading loses " (í vinnslu)" / " (óstaðfest)"
+	 * (and the italics that went with it, so "<em>Þriðja kynslóð</em> (í vinnslu)" becomes "Þriðja kynslóð" like
+	 * gens 1-2), and a note that is exactly one of IN_PROGRESS_NOTES is emptied. Any other text is kept.
+	 *
+	 * @return array{kynslodir: array, changed: int}
+	 */
+	public static function confirmed( array $kynslodir ): array {
+		$changed = 0;
+		foreach ( $kynslodir as $i => $k ) {
+			$n = (int) ( $k['kynslod'] ?? 0 );
+			if ( $n < 3 || $n > 9 ) {
+				continue;
+			}
+			$heading = (string) ( $k['heiti_html'] ?? '' );
+			$new     = preg_replace( '/^\s*<em>([^<]*)<\/em>\s*\((?:í vinnslu|óstaðfest)\)\s*$/iu', '$1', $heading );
+			if ( $new === $heading ) {
+				$new = trim( (string) preg_replace( '/\s*\((?:í vinnslu|óstaðfest)\)/iu', '', $heading ) );
+			}
+			$note     = (string) ( $k['skyring_html'] ?? '' );
+			$new_note = in_array( Csv::plain( $note ), self::IN_PROGRESS_NOTES, true ) ? '' : $note;
+			if ( $new !== $heading || $new_note !== $note ) {
+				$kynslodir[ $i ]['heiti_html']   = $new;
+				$kynslodir[ $i ]['skyring_html'] = $new_note;
+				++$changed;
+			}
+		}
+		return array( 'kynslodir' => $kynslodir, 'changed' => $changed );
+	}
 }

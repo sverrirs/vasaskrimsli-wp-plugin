@@ -1,0 +1,402 @@
+[
+ {
+  "numer": 8,
+  "fyrri": {
+   "lysing": "Skjaldborgari er dökkblá skjaldbaka með brúna skel, loðin eyru og þykkan loðinn hala. Þegar bankað er á hann dregur hann höfuðið inn í skelina, en halinn stendur alltaf aðeins út. Hann getur orðið mjög gamall, og á skel elstu skjaldborgaranna vaxa þörungar og mosi."
+  },
+  "nytt": {
+   "lysing": "Skjaldborgari er dökkblá skjaldbaka með brúna skel, loðin eyru og þykkan loðinn hala. Þegar bankað er á hann dregur hann höfuðið inn í skelina, en halinn stendur alltaf aðeins út. Hann getur orðið mjög gamall, og á skel elstu Skjaldborgaranna vaxa þörungar og mosi."
+  }
+ },
+ {
+  "numer": 11,
+  "fyrri": {
+   "thyding": "<strong>Púpa:</strong> Hylki sem lirfa myndar utan um sig áður en hún verður fluga.<br><strong>-isti:</strong> Eins og í píanisti og gítaristi: sá sem stundar eitthvað. Púpisti er atvinnupúpa!<br><strong>Íslenska:</strong> Orðið <em>púpa</em> kom inn í íslensku á 18. öld. Í latínu þýddi orðið fyrst „stelpukrakki“, en náttúrufræðingar fóru síðar að nota það um þetta þroskastig skordýra."
+  },
+  "nytt": {
+   "thyding": "<strong>Púpa:</strong> Skordýr á þroskastiginu milli lirfu og fullorðins dýrs.<br><strong>-isti:</strong> Eins og í píanisti og gítaristi: sá sem stundar eitthvað. Púpisti er atvinnupúpa!<br><strong>Íslenska:</strong> Orðið <em>púpa</em> kom inn í íslensku á 18. öld. Í latínu þýddi orðið fyrst „stelpukrakki“, en náttúrufræðingar fóru síðar að nota það um þetta þroskastig skordýra."
+  }
+ },
+ {
+  "numer": 29,
+  "fyrri": {
+   "lysing": "Náldur er lítið ljósblátt dýr með dökkbláa bletti, stór eyru, lítið horn á enninu og smáa eitraða gadda á bakinu. Hann er alltaf kvenkyns og er rólegur og friðsamur, og notar eitrið aðeins þegar honum finnst sér ógnað. Hann finnur vel lykt og notar veiðihárin til að kanna vindinn þegar hún leitar að berjum."
+  },
+  "nytt": {
+   "lysing": "Náldur er lítið ljósblátt dýr með dökkbláa bletti, stór eyru, lítið horn á enninu og smáa eitraða gadda á bakinu. Hann er alltaf kvenkyns og er rólegur og friðsamur, og notar eitrið aðeins þegar honum finnst sér ógnað. Hann finnur vel lykt og notar veiðihárin til að kanna vindinn þegar hann leitar að berjum."
+  }
+ },
+ {
+  "numer": 34,
+  "fyrri": {
+   "lysing": "Nálkonungur er stór fjólublá vera sem stendur á tveimur fótum, með eitrað horn á enninu, gadda á bakinu og húð sem er hörð eins og stál. Hann er alltaf karlkyns og mjög stoltur af styrk sínum. Kraftmikill halinn er svo sterkur að hann getur fellt rafmagnsmastur, og aðeins náldrottning sem hann hefur lengi búið með getur róað hann."
+  },
+  "nytt": {
+   "lysing": "Nálkonungur er stór fjólublá vera sem stendur á tveimur fótum, með eitrað horn á enninu, gadda á bakinu og húð sem er hörð eins og stál. Hann er alltaf karlkyns og mjög stoltur af styrk sínum. Kraftmikill halinn er svo sterkur að hann getur fellt rafmagnsmastur, og aðeins Náldrottning sem hann hefur lengi búið með getur róað hann."
+  }
+ },
+ {
+  "numer": 51,
+  "fyrri": {
+   "thyding": "<strong>Graflari:</strong> Sá sem grefur.<br><strong>-ar:</strong> Fleirtöluending. Hér eru þrír graflarar saman.<br><strong>Íslenska:</strong> Orð sem enda á <em>-ari</em> fá <em>-arar</em> í fleirtölu: einn kennari, margir kennarar.",
+   "lysing": "Graflarar eru þrír graflarar sem deila einum líkama, en enginn veit hvernig hann lítur út því hann er alltaf grafinn í jörðina. Höfuðin þrjú hugsa sömu hugsanirnar og vinna saman, og þau dúa upp og niður til að losa um moldina. Þeir grafa sig svo hratt og djúpt að jörðin skelfur, og fólk heldur stundum að það sé jarðskjálfti."
+  },
+  "nytt": {
+   "thyding": "<strong>Graflari:</strong> Sá sem grefur.<br><strong>-ar:</strong> Fleirtöluending. Hér eru þrír Graflarar saman.<br><strong>Íslenska:</strong> Orð sem enda á <em>-ari</em> fá <em>-arar</em> í fleirtölu: einn kennari, margir kennarar.",
+   "lysing": "Graflarar eru þrír Graflarar sem deila einum líkama, en enginn veit hvernig hann lítur út því hann er alltaf grafinn í jörðina. Höfuðin þrjú hugsa sömu hugsanirnar og vinna saman, og þau dúa upp og niður til að losa um moldina. Þeir grafa sig svo hratt og djúpt að jörðin skelfur, og fólk heldur stundum að það sé jarðskjálfti."
+  }
+ },
+ {
+  "numer": 74,
+  "fyrri": {
+   "lysing": "Aurgaur er grjótkúla með úfnar steinaugabrúnir og tvo sterka handleggi en enga fætur. Hann klifrar upp brattar fjallaslóðir með handleggjunum, og fólk heldur oft að hann sé venjulegur steinn og stígur á hann. Hann er stoltur af því hve harður hann er og ber sig saman við aðra aurgaura til að sjá hver sé harðastur."
+  },
+  "nytt": {
+   "lysing": "Aurgaur er grjótkúla með úfnar steinaugabrúnir og tvo sterka handleggi en enga fætur. Hann klifrar upp brattar fjallaslóðir með handleggjunum, og fólk heldur oft að hann sé venjulegur steinn og stígur á hann. Hann er stoltur af því hve harður hann er og ber sig saman við aðra Aurgaura til að sjá hver sé harðastur."
+  }
+ },
+ {
+  "numer": 80,
+  "fyrri": {
+   "lysing": "Sljónatan er bleik vera sem stendur á tveimur fótum, með fjarræn augu og gráa gaddaskel sem hefur bitið sig fasta á halann. Hann lifir letilegu lífi við sjóinn og er friðsamur. Ef skelin dettur af halanum verður hann aftur að venjulegum sljóni."
+  },
+  "nytt": {
+   "lysing": "Sljónatan er bleik vera sem stendur á tveimur fótum, með fjarræn augu og gráa gaddaskel sem hefur bitið sig fasta á halann. Hann lifir letilegu lífi við sjóinn og er friðsamur. Ef skelin dettur af halanum verður hann aftur að venjulegum Sljóni."
+  }
+ },
+ {
+  "numer": 82,
+  "fyrri": {
+   "lysing": "Seglagerði er þrír seglar sem hafa tengst saman með sterkum segulkrafti. Segulkrafturinn er svo öflugur að hann hitar loftið í kring og þurrkar upp allan raka, og það getur valdið eyrnaverk að fara of nálægt. Þeir sjást oft þegar sólblettum fjölgar."
+  },
+  "nytt": {
+   "lysing": "Seglagerði er þrír seglar sem hafa tengst saman með sterkum segulkrafti. Segulkrafturinn er svo öflugur að hann hitar loftið í kring og þurrkar upp allan raka, og það getur valdið eyrnaverk að fara of nálægt. Það sést oft þegar sólblettum fjölgar."
+  }
+ },
+ {
+  "numer": 88,
+  "fyrri": {
+   "lysing": "Drullupolli er fjólublá slímug drulla með tvö stór augu, galopinn munn og tvo handleggi. Hann býr í skítugum lækjum, vötnum og skólplögnum og nærist á drullu og úrgangi. Hann lyktar svo illa að ekkert vex þar sem hann fer um, og bútar sem detta af honum verða að nýjum drullupollum."
+  },
+  "nytt": {
+   "lysing": "Drullupolli er fjólublá slímug drulla með tvö stór augu, galopinn munn og tvo handleggi. Hann býr í skítugum lækjum, vötnum og skólplögnum og nærist á drullu og úrgangi. Hann lyktar svo illa að ekkert vex þar sem hann fer um, og bútar sem detta af honum verða að nýjum Drullupollum."
+  }
+ },
+ {
+  "numer": 91,
+  "fyrri": {
+   "lysing": "Vígulker er skeljadýr með dökkt perlulegt andlit inni í tvöfaldri skel alsettri hvössum göddum. Skelin er svo hörð að hún þolir sprengju og enginn hefur séð hvað er inni í henni. Þegar ráðist er á það skýtur það göddunum á óvininn í hröðum hrinum."
+  },
+  "nytt": {
+   "lysing": "Vígulker er skeljadýr með dökkt perlulegt andlit inni í tvöfaldri skel alsettri hvössum göddum. Skelin er svo hörð að hún þolir sprengju og enginn hefur séð hvað er inni í því. Þegar ráðist er á það skýtur það göddunum á óvininn í hröðum hrinum."
+  }
+ },
+ {
+  "numer": 93,
+  "fyrri": {
+   "lysing": "Reimnir er fjólublár draugur úr gasi með göddótt höfuð, langa bleika tungu og tvær hendur sem svífa lausar fyrir framan hann. Hann felur sig í algeru myrkri, hræðist ljós og getur svifið í gegnum veggi. Ef þú hrasar án ástæðu eða heyrir hljóð þegar enginn er nálægt, gæti það verið reimnir."
+  },
+  "nytt": {
+   "lysing": "Reimnir er fjólublár draugur úr gasi með göddótt höfuð, langa bleika tungu og tvær hendur sem svífa lausar fyrir framan hann. Hann felur sig í algeru myrkri, hræðist ljós og getur svifið í gegnum veggi. Ef þú hrasar án ástæðu eða heyrir hljóð þegar enginn er nálægt, gæti það verið Reimnir."
+  }
+ },
+ {
+  "numer": 103,
+  "fyrri": {
+   "lysing": "Tálmatré er hávaxin vera sem líkist pálmatré, með brúnan stofn, græn laufblöð og þrjú gul höfuð sem líkjast kókoshnetum. Hvert höfuð hugsar sínar eigin hugsanir og því er mikill hávaði í því, en höfuðin rífast þó aldrei. Ef eitt höfuðið verður of stórt dettur það af og verður að seggaldini."
+  },
+  "nytt": {
+   "lysing": "Tálmatré er hávaxin vera sem líkist pálmatré, með brúnan stofn, græn laufblöð og þrjú gul höfuð sem líkjast kókoshnetum. Hvert höfuð hugsar sínar eigin hugsanir og því er mikill hávaði í því, en höfuðin rífast þó aldrei. Ef eitt höfuðið verður of stórt dettur það af og verður að Seggaldini."
+  }
+ },
+ {
+  "numer": 133,
+  "fyrri": {
+   "lysing": "Sniðdýr er lítið, loðið brúnt dýr með löng oddhvöss eyru, ljósan feldkraga og loðið skott með ljósum enda. Erfðaefni þess er óstöðugt og lagar sig auðveldlega að umhverfinu. Þess vegna getur það þróast á marga ólíka vegu, til dæmis í marbúa, rafbúa eða glóðbúa."
+  },
+  "nytt": {
+   "lysing": "Sniðdýr er lítið, loðið brúnt dýr með löng oddhvöss eyru, ljósan feldkraga og loðið skott með ljósum enda. Erfðaefni þess er óstöðugt og lagar sig auðveldlega að umhverfinu. Þess vegna getur það þróast á marga ólíka vegu, til dæmis í Marbúa, Rafbúa eða Glóðbúa."
+  }
+ },
+ {
+  "numer": 143,
+  "fyrri": {
+   "lysing": "Hrotþurs er risastór, dökkgrænblá vera sem er nær öll magi, með ljóst andlit og litla handleggi og fætur. Hann er mjög latur og vaknar bara til að borða, um 400 kíló af mat á dag, og sofnar svo aftur. Hann étur allt, jafnvel myglaðan mat, og það sem hljómar eins og hljóð í honum eru oft hrotur hans eða garnagaul."
+  },
+  "nytt": {
+   "lysing": "Hrotþurs er risastór, dökkgrænblá vera sem er nær öll magi, með ljóst andlit og litla handleggi og fætur. Hann er mjög latur og vaknar bara til að borða, um 400 kíló af mat á dag, og sofnar svo aftur. Hann étur allt, jafnvel myglaðan mat, og hljóðin sem heyrast í honum eru oft hrotur eða garnagaul."
+  }
+ },
+ {
+  "numer": 150,
+  "fyrri": {
+   "lysing": "Tvímýta er grá vera í mannslíki með kattarlegt útlit, langan fjólubláan hala og fjólubláan kvið. Hún var búin til af vísindamanni úr erfðaefni mýtu, en er bæði stærri og með allt annað skap. Hún býr yfir gríðarlegum hugarkrafti og köld, glóandi augun vekja ótta hjá óvinum hennar."
+  },
+  "nytt": {
+   "lysing": "Tvímýta er grá vera í mannslíki með kattarlegt útlit, langan fjólubláan hala og fjólubláan kvið. Hún var búin til af vísindamanni úr erfðaefni Mýtu, en er bæði stærri og með allt annað skap. Hún býr yfir gríðarlegum hugarkrafti og köld, glóandi augun vekja ótta hjá óvinum hennar."
+  }
+ },
+ {
+  "numer": 179,
+  "fyrri": {
+   "lysing": "Skærgemsi er lítil kind með mjúka, ljósa ull og bláan haus. Ullin vex stöðugt og hleðst stöðurafmagni, og þá tvöfaldast hún að umfangi og gefur stuð ef komið er við hana. Á skottinu er appelsínugul kúla sem lýsir eins og ljósapera, því skærar sem meira rafmagn safnast."
+  },
+  "nytt": {
+   "lysing": "Skærgemsi er lítil kind með mjúka, ljósa ull og bláan haus. Ullin vex stöðugt og hleðst stöðurafmagni, og þá tvöfaldast hún að umfangi og gefur stuð ef komið er við hann. Á skottinu er appelsínugul kúla sem lýsir eins og ljósapera, því skærar sem meira rafmagn safnast."
+  }
+ },
+ {
+  "numer": 205,
+  "fyrri": {
+   "lysing": "Barrvígi er stór kúla í harðri stálskel, og það eina sem sést af því eru augun sem gægjast út. Það situr fast á trjástofni eins og vígi og skýtur skelbrotum að hverjum sem nálgast. Það opnar skelina til að grípa bráð, en svo hratt að enginn hefur séð hvað er inni í henni."
+  },
+  "nytt": {
+   "lysing": "Barrvígi er stór kúla í harðri stálskel, og það eina sem sést af því eru augun sem gægjast út. Það situr fast á trjástofni eins og vígi og skýtur skelbrotum að hverjum sem nálgast. Það opnar skelina til að grípa bráð, en svo hratt að enginn hefur séð hvað er inni í því."
+  }
+ },
+ {
+  "numer": 232,
+  "fyrri": {
+   "lysing": "Erkifantur er grár fíll með þykka, svarta húð eftir endilöngu bakinu og hvítar skögultennur. Hann hringar sig í kúlu og rúllar á ógnarhraða á andstæðinginn, svo fast að hann gæti fellt heilt hús. Húðin er svo hörð að venjuleg högg rispa hana ekki einu sinni, og því stærri sem skögultennurnar eru, því hærra er hann settur í hjörðinni."
+  },
+  "nytt": {
+   "lysing": "Erkifantur er grár fíll með þykka, svarta húð eftir endilöngu bakinu og hvítar skögultennur. Hann hringar sig í kúlu og rúllar á ógnarhraða á andstæðinginn, svo fast að hann gæti fellt heilt hús. Húðin er svo hörð að venjuleg högg rispa hann ekki einu sinni, og því stærri sem skögultennurnar eru, því hærra er hann settur í hjörðinni."
+  }
+ },
+ {
+  "numer": 247,
+  "fyrri": {
+   "thyding": "<strong>Gífur:</strong> Tröll/stór.<br><strong>Púpa:</strong> Hylki.<br><strong>Íslenska:</strong> <em>Gífur</em> var gamalt orð um tröllkonu eða óvætt. Af því er dregið orðið <em>gífurlegur</em>, til dæmis <em>krafturinn í fossinum er gífurlegur</em>.<br><strong>Vissir þú?</strong> Latneska orðið sem <em>púpa</em> er komið af merkti upphaflega stelpukrakki."
+  },
+  "nytt": {
+   "thyding": "<strong>Gífur:</strong> Tröll/stór.<br><strong>Púpa:</strong> Skordýr á þroskastiginu milli lirfu og fullorðins dýrs.<br><strong>Íslenska:</strong> <em>Gífur</em> var gamalt orð um tröllkonu eða óvætt. Af því er dregið orðið <em>gífurlegur</em>, til dæmis <em>krafturinn í fossinum er gífurlegur</em>.<br><strong>Vissir þú?</strong> Latneska orðið sem <em>púpa</em> er komið af merkti upphaflega stelpukrakki."
+  }
+ },
+ {
+  "numer": 336,
+  "fyrri": {
+   "lysing": "Saxslanga er löng, svört slanga með gular merkingar, rauðar vígtennur og skott sem er eins og sverðsblað. Hún brýnir skottið á hörðum steinum og notar það til að slá frá sér. Hún felur sig í háu grasi og á í ævafornri óvild við Klómangri."
+  },
+  "nytt": {
+   "lysing": "Saxslanga er löng, svört slanga með gular merkingar, rauðar vígtennur og skott sem er eins og sverðsblað. Hún brýnir skottið á hörðum steinum og notar það til að slá frá sér. Hún felur sig í háu grasi og á í ævafornri óvild við Klómangur."
+  }
+ },
+ {
+  "numer": 348,
+  "fyrri": {
+   "lysing": "Beltisgeir er forn vera á tveimur fótum, þakin þykkum, gráblám brynjuplötum, með tvær risastórar klær. Brynjan er svo sterk að öll högg skoppa af henni, og klærnar geta stungist í gegnum stálplötu. Hann býr á landi en kafar í sjóinn þegar hann veiðir."
+  },
+  "nytt": {
+   "lysing": "Beltisgeir er forn vera á tveimur fótum, þakin þykkum, gráblám brynjuplötum, með tvær risastórar klær. Brynjan er svo sterk að öll högg skoppa af honum, og klærnar geta stungist í gegnum stálplötu. Hann býr á landi en kafar í sjóinn þegar hann veiðir."
+  }
+ },
+ {
+  "numer": 363,
+  "fyrri": {
+   "lysing": "Kúluselur er bústinn, kringlóttur selur með mjúkan, ljósbláan feld með hvítum blettum. Hann kemst miklu hraðar áfram með því að rúlla en að ganga, og rúllar jafnvel yfir hafísinn. Þegar kúluselir borða saman klappa þeir allir í einu af gleði, svo matmálstímarnir eru háværir."
+  },
+  "nytt": {
+   "lysing": "Kúluselur er bústinn, kringlóttur selur með mjúkan, ljósbláan feld með hvítum blettum. Hann kemst miklu hraðar áfram með því að rúlla en að ganga, og rúllar jafnvel yfir hafísinn. Þegar Kúluselir borða saman klappa þeir allir í einu af gleði, svo matmálstímarnir eru háværir."
+  }
+ },
+ {
+  "numer": 372,
+  "fyrri": {
+   "lysing": "Skeldreki er ferfætt vera, nær alveg hulin hvítri skel úr sama efni og bein. Skelin er svo hörð að högg skoppa af henni, en hún er líka svo þung að hann hreyfir sig hægt. Inni í skelinni er líkaminn að breytast, og á meðan felur hann sig í helli og borðar varla neitt."
+  },
+  "nytt": {
+   "lysing": "Skeldreki er ferfætt vera, nær alveg hulin hvítri skel úr sama efni og bein. Skelin er svo hörð að högg skoppa af honum, en hún er líka svo þung að hann hreyfir sig hægt. Inni í skelinni er líkaminn að breytast, og á meðan felur hann sig í helli og borðar varla neitt."
+  }
+ },
+ {
+  "numer": 375,
+  "fyrri": {
+   "lysing": "Parketill er blágræn málmvera sem verður til þegar tveir Bjölluketlar renna saman í einn. Heilarnir tveir tengjast með segultaugum og saman mynda þeir sterka hugarorku. Hann svífur á segulmagni, flýgur hraðar en hundrað kílómetrar á klukkustund og er svo harður að hann rispast ekki einu sinni í árekstri við þotu."
+  },
+  "nytt": {
+   "lysing": "Parketill er blágræn málmvera sem verður til þegar tveir Bjöllukatlar renna saman í einn. Heilarnir tveir tengjast með segultaugum og saman mynda þeir sterka hugarorku. Hann svífur á segulmagni, flýgur hraðar en hundrað kílómetrar á klukkustund og er svo harður að hann rispast ekki einu sinni í árekstri við þotu."
+  }
+ },
+ {
+  "numer": 376,
+  "fyrri": {
+   "lysing": "Kvartill er risastór, blágræn málmvera með fjóra fætur og stóran málmkross á andlitinu. Hann verður til þegar tveir Parketlar renna saman og hefur því fjóra heila. Saman eru heilarnir fjórir fljótari að reikna en ofurtölva, og hann getur svifið í loftinu með því að draga upp fæturna."
+  },
+  "nytt": {
+   "lysing": "Kvartill er risastór, blágræn málmvera með fjóra fætur og stóran málmkross á andlitinu. Hann verður til þegar tveir Parkatlar renna saman og hefur því fjóra heila. Saman eru heilarnir fjórir fljótari að reikna en ofurtölva, og hann getur svifið í loftinu með því að draga upp fæturna."
+  }
+ },
+ {
+  "numer": 401,
+  "fyrri": {
+   "lysing": "Krybbli er lítið, rautt skordýr með stuttar fætur og tvö hörð, svört loftnet. Þegar hann hristir höfuðið slást loftnetin saman og það hljómar eins og sílófónn. Með þessum hljóðum spjallar hann við aðra krybbla, og þeir sjást helst á haustkvöldum."
+  },
+  "nytt": {
+   "lysing": "Krybbli er lítið, rautt skordýr með stuttar fætur og tvö hörð, svört loftnet. Þegar hann hristir höfuðið slást loftnetin saman og það hljómar eins og sílófónn. Með þessum hljóðum spjallar hann við aðra Krybbla, og þeir sjást helst á haustkvöldum."
+  }
+ },
+ {
+  "numer": 404,
+  "fyrri": {
+   "lysing": "Leiftraljón er blár og svartur köttur með svart fax um höfuðið. Það teygir fram klærnar þegar hann mætir andstæðingi, og um þær streymir svo sterkt rafmagn að smá rispa getur svæft óvin. Þau búa í litlum hópum og tala saman með rafmagnsstraumum úr klónum."
+  },
+  "nytt": {
+   "lysing": "Leiftraljón er blár og svartur köttur með svart fax um höfuðið. Það teygir fram klærnar þegar það mætir andstæðingi, og um þær streymir svo sterkt rafmagn að smá rispa getur svæft óvin. Þau búa í litlum hópum og tala saman með rafmagnsstraumum úr klónum."
+  }
+ },
+ {
+  "numer": 473,
+  "fyrri": {
+   "lysing": "Lubbafíll er risastór loðfíll með þykkan, brúnan feld og skögultennur úr hreinum ís. Hann var algengur um allan heim á ísöld en þeim fækkaði þegar hlýnaði. Eitt sinn var grafinn upp frosinn lubbafíll úr tíu þúsund ára gömlum jarðvegi, og hann vaknaði til lífsins."
+  },
+  "nytt": {
+   "lysing": "Lubbafíll er risastór loðfíll með þykkan, brúnan feld og skögultennur úr hreinum ís. Hann var algengur um allan heim á ísöld en þeim fækkaði þegar hlýnaði. Eitt sinn var grafinn upp frosinn Lubbafíll úr tíu þúsund ára gömlum jarðvegi, og hann vaknaði til lífsins."
+  }
+ },
+ {
+  "numer": 489,
+  "fyrri": {
+   "lysing": "Marögn er lítil, blá vera með kringlótt höfuð og flotsekk á kollinum með löngu loftneti. Hún blæs upp sekkinn og lætur sig reka um hlý höf í leit að mat, oft í hópum. Sama hversu langt hún rekur snýr hún alltaf aftur þangað sem hann fæddist."
+  },
+  "nytt": {
+   "lysing": "Marögn er lítil, blá vera með kringlótt höfuð og flotsekk á kollinum með löngu loftneti. Hún blæs upp sekkinn og lætur sig reka um hlý höf í leit að mat, oft í hópum. Sama hversu langt hún rekur snýr hún alltaf aftur þangað sem hún fæddist."
+  }
+ },
+ {
+  "numer": 502,
+  "fyrri": {
+   "lysing": "Tvískel er ljósblár otur með löng hvít veiðihár og tvær skeljar á lærunum. Hún tekur skeljarnar af sér og berst með þeim báðum í einu, og hún æfir sig daglega af mikilli alvöru. Hreyfingar hennar flæða eins og vatn þegar hann sveiflar skeljunum."
+  },
+  "nytt": {
+   "lysing": "Tvískel er ljósblár otur með löng hvít veiðihár og tvær skeljar á lærunum. Hún tekur skeljarnar af sér og berst með þeim báðum í einu, og hún æfir sig daglega af mikilli alvöru. Hreyfingar hennar flæða eins og vatn þegar hún sveiflar skeljunum."
+  }
+ },
+ {
+  "numer": 560,
+  "fyrri": {
+   "lysing": "Hettubrók er appelsínugul eðla með rauðan kamb á höfðinu og laust, gult skinn sem hangir eins og víðar buxur og hetta. Hún dregur skinnið upp til að verja sig á meðan hún sparkar, og sá sem hefur stærsta kambinn ræður hópnum. Þótt hún sé dónaleg hugsar hún vel um fjölskyldu sína, vini og svæði."
+  },
+  "nytt": {
+   "lysing": "Hettubrók er appelsínugul eðla með rauðan kamb á höfðinu og laust, gult skinn sem hangir eins og víðar buxur og hetta. Hún dregur skinnið upp til að verja sig á meðan hún sparkar, og sú sem hefur stærsta kambinn ræður hópnum. Þótt hún sé dónaleg hugsar hún vel um fjölskyldu sína, vini og svæði."
+  }
+ },
+ {
+  "numer": 573,
+  "fyrri": {
+   "lysing": "Þriffína er grá og loðin vera sem líkist kinkillu, með tvo langa, hvíta feldlokka sem vefjast um hana eins og trefill. Hvíti feldurinn er smurður sérstakri olíu, svo högg renna af honum og ryk loðir ekki við hann. Hún ber olíuna líka á hreiðrið sitt og þolir ekki eitt einasta rykkorn."
+  },
+  "nytt": {
+   "lysing": "Þriffína er grá og loðin vera sem líkist kinkillu, með tvo langa, hvíta feldlokka sem vefjast um hana eins og trefill. Hvíti feldurinn er smurður sérstakri olíu, svo högg renna af henni og ryk loðir ekki við hana. Hún ber olíuna líka á hreiðrið sitt og þolir ekki eitt einasta rykkorn."
+  }
+ },
+ {
+  "numer": 619,
+  "fyrri": {
+   "lysing": "Hreysikappi er gulur og rauður, lipur vera sem líkist hreysiketti, með rauða handleggi sem minna á víðar ermar. Hann er ekki mjög sterkur, en bætir það upp með hröðum, flæðandi höggum og spörkum hverju á fætur öðru. Hóparnir draga sig upp til fjalla til að æfa, og á morgnana hreyfa þeir sig hægt í gegnum röð af stellingum."
+  },
+  "nytt": {
+   "lysing": "Hreysikappi er gul og rauð, lipur vera sem líkist hreysiketti, með rauða handleggi sem minna á víðar ermar. Hann er ekki mjög sterkur, en bætir það upp með hröðum, flæðandi höggum og spörkum hverju á fætur öðru. Hóparnir draga sig upp til fjalla til að æfa, og á morgnana hreyfa þeir sig hægt í gegnum röð af stellingum."
+  }
+ },
+ {
+  "numer": 665,
+  "fyrri": {
+   "thyding": "<strong>Púður:</strong> Fínt duft; hún spýtir dufti þegar á hana er ráðist.<br><strong>Púpa:</strong> Hýðið sem lirfa breytist í áður en hún verður fiðrildi.<br><strong>Náttúra:</strong> Inni í púpunni leysist lirfan nánast upp og raðar sér saman upp á nýtt sem fiðrildi.<br><strong>Íslenska:</strong> Púðursnjór er laus og léttur snjór, fínn eins og púður."
+  },
+  "nytt": {
+   "thyding": "<strong>Púður:</strong> Fínt duft; hún spýtir dufti þegar á hana er ráðist.<br><strong>Púpa:</strong> Skordýr á þroskastiginu milli lirfu og fullorðins dýrs.<br><strong>Náttúra:</strong> Inni í púpunni leysist lirfan nánast upp og raðar sér saman upp á nýtt sem fiðrildi.<br><strong>Íslenska:</strong> Púðursnjór er laus og léttur snjór, fínn eins og púður."
+  }
+ },
+ {
+  "numer": 667,
+  "fyrri": {
+   "lysing": "Ljónlogi er lítið, brúnt ljón með rauðgulan makkatopp á milli eyrnanna. Hann er forvitinn og fljótur að byrja slagsmál, og þegar hann reiðist eða berst hitnar makkinn. Ungir ljónlogar alast upp í ljónahópi, en þegar þeir geta veitt sjálfir fara þeir burt og lifa einir til að verða sterkari."
+  },
+  "nytt": {
+   "lysing": "Ljónlogi er lítið, brúnt ljón með rauðgulan makkatopp á milli eyrnanna. Hann er forvitinn og fljótur að byrja slagsmál, og þegar hann reiðist eða berst hitnar makkinn. Ungir Ljónlogar alast upp í ljónahópi, en þegar þeir geta veitt sjálfir fara þeir burt og lifa einir til að verða sterkari."
+  }
+ },
+ {
+  "numer": 700,
+  "fyrri": {
+   "lysing": "Blíða er rjómalituð og bleik vera með slaufur og borða sem líkjast silkiböndum. Úr borðunum streymir róandi kraftur sem eyðir allri óvild, svo skrímslið getur stöðvað slagsmál á augabragði. Hún vefur borðunum um handlegg vinar síns þegar þeir ganga saman og finnur þannig hvernig honum líður."
+  },
+  "nytt": {
+   "lysing": "Blíða er rjómalituð og bleik vera með slaufur og borða sem líkjast silkiböndum. Úr borðunum streymir róandi kraftur sem eyðir allri óvild, svo skrímslið getur stöðvað slagsmál á augabragði. Hún vefur borðunum um handlegg vinar síns þegar þau ganga saman og finnur þannig hvernig honum líður."
+  }
+ },
+ {
+  "numer": 710,
+  "fyrri": {
+   "lysing": "Draugaker er lítil draugavera sem býr í graskeri. Í graskerinu býr andi, og við sólsetur verður hann órólegur og fer á stjá. Hann safnar flakkandi öndum í búkinn sinn og fylgir þeim á þann stað þar sem þeir eiga heima. Ljósið úr götunum á graskerinu getur dáleitt þá sem horfa á það."
+  },
+  "nytt": {
+   "lysing": "Draugaker er lítil draugavera sem býr í graskeri. Í graskerinu býr andi, og við sólsetur verður það órólegt og fer á stjá. Það safnar flakkandi öndum í búkinn sinn og fylgir þeim á þann stað þar sem þeir eiga heima. Ljósið úr götunum á graskerinu getur dáleitt þá sem horfa á það."
+  }
+ },
+ {
+  "numer": 754,
+  "fyrri": {
+   "lysing": "Brönuljár er planta sem líkist bæði beiðuskordýri og fallegu blómi, með bleikan búk og rauð, beitt krónublöð á örmunum eins og ljáir. Hann ilmar eins og blóm og lokkar þannig skordýr til sín. Þegar hann safnar ljósi skýtur hún geislum úr ljánum sem skera í gegnum þykkar málmplötur. Þegar hann berst lítur út eins og hann dansi."
+  },
+  "nytt": {
+   "lysing": "Brönuljár er planta sem líkist bæði beiðuskordýri og fallegu blómi, með bleikan búk og rauð, beitt krónublöð á örmunum eins og ljáir. Hann ilmar eins og blóm og lokkar þannig skordýr til sín. Þegar hann safnar ljósi skýtur hann geislum úr ljánum sem skera í gegnum þykkar málmplötur. Þegar hann berst lítur út eins og hann dansi."
+  }
+ },
+ {
+  "numer": 819,
+  "fyrri": {
+   "lysing": "Kinnesti er lítill grábrúnn íkorni með stórt loðið skott og kinnar sem geta teygst margfalt út. Það treður berjum í kinnarnar og geymir afganginn í skottinu, því það er alltaf hrætt um að verða svangur. Ef kinnarnar tæmast verður það órólegt og fyllir þær jafnvel af smásteinum."
+  },
+  "nytt": {
+   "lysing": "Kinnesti er lítill grábrúnn íkorni með stórt loðið skott og kinnar sem geta teygst margfalt út. Það treður berjum í kinnarnar og geymir afganginn í skottinu, því það er alltaf hrætt um að verða svangt. Ef kinnarnar tæmast verður það órólegt og fyllir þær jafnvel af smásteinum."
+  }
+ },
+ {
+  "numer": 825,
+  "fyrri": {
+   "thyding": "<strong>Depill:</strong> punktur; bláu hringirnir á skelinni blikka eins og ljós á skjá.<br><strong>Púpa:</strong> hýðið sem skordýr breytist í, eins og Púpisti (#11).<br><strong>Náttúra:</strong> Inni í púpunni breytist lirfan nær alveg og kemur út sem fullorðið skordýr með vængi."
+  },
+  "nytt": {
+   "thyding": "<strong>Depill:</strong> punktur; bláu hringirnir á skelinni blikka eins og ljós á skjá.<br><strong>Púpa:</strong> skordýr á þroskastiginu milli lirfu og fullorðins dýrs, eins og Púpisti (#11).<br><strong>Náttúra:</strong> Inni í púpunni breytist lirfan nær alveg og kemur út sem fullorðið skordýr með vængi."
+  }
+ },
+ {
+  "numer": 833,
+  "fyrri": {
+   "lysing": "Nartbaka er lítil grænblá skjaldbaka með stórt höfuð, grjóthart horn og eina stóra framtönn. Tönnin er enn að vaxa og það klæjar svo undan henni að hún bítur í allt sem er fyrir framan hann. Þegar hún bítur sleppir hún ekki takinu, og börn leika sér að því að lyfta prikum sem hún hangir á."
+  },
+  "nytt": {
+   "lysing": "Nartbaka er lítil grænblá skjaldbaka með stórt höfuð, grjóthart horn og eina stóra framtönn. Tönnin er enn að vaxa og það klæjar svo undan henni að hún bítur í allt sem er fyrir framan hana. Þegar hún bítur sleppir hún ekki takinu, og börn leika sér að því að lyfta prikum sem hún hangir á."
+  }
+ },
+ {
+  "numer": 977,
+  "fyrri": {
+   "thyding": "<strong>Gleypa:</strong> kyngja í heilu lagi.<br><strong>-ir:</strong> sá sem gerir. Hann er risastór fiskur sem gleypir allt.<br><strong>Goðafræði:</strong> Gleipnir, með p í stað y, er fjöturinn sem batt Fenrisúlf. Dvergar gerðu hann úr sex hlutum, meðal annars dyn kattarins og skeggi konunnar.",
+   "lysing": "Gleypir er risastór blár fiskur, einn sá stærsti sem fundist hefur, með víðan kjaft og langa þræði við varirnar. Hann er gráðugur og svo sterkur að stórar öldur rísa þegar hann byltir sér, en samt á hann erfitt með að ná sér í mat. Því vinnur hann með litla drekafiskinum Fiskívaf og fylgir því dyggilega eins og yfirmanni sínum."
+  },
+  "nytt": {
+   "thyding": "<strong>Gleypa:</strong> kyngja í heilu lagi.<br><strong>-ir:</strong> sá sem gerir. Hann er risastór fiskur sem gleypir allt.<br><strong>Goðafræði:</strong> Gleipnir, með i í stað y og n á undan endingunni, er fjöturinn sem batt Fenrisúlf. Dvergar gerðu hann úr sex hlutum, meðal annars dyn kattarins og skeggi konunnar.",
+   "lysing": "Gleypir er risastór blár fiskur, einn sá stærsti sem fundist hefur, með víðan kjaft og langa þræði við varirnar. Hann er gráðugur og svo sterkur að stórar öldur rísa þegar hann byltir sér, en samt á hann erfitt með að ná sér í mat. Því vinnur hann með litla drekafiskinum Fiskívafi og fylgir því dyggilega eins og yfirmanni sínum."
+  }
+ },
+ {
+  "numer": 987,
+  "fyrri": {
+   "thyding": "<strong>Flug:</strong> Það að fljúga um loftið.<br><strong>Faxi:</strong> sá sem ber mikið fax; gamalt hestsheiti. Hárið á þessari svífandi vofu, fornri útgáfu Misfara (#200), líkist vængjum.<br><strong>Goðafræði:</strong> Í Snorra-Eddu dregur hesturinn Skinfaxi daginn yfir himininn og Hrímfaxi nóttina.<br><strong>Vissir þú?</strong> Íslenskar flugvélar hafa heitið Gullfaxi og Sólfaxi."
+  },
+  "nytt": {
+   "thyding": "<strong>Flug:</strong> Það að fljúga um loftið.<br><strong>Faxi:</strong> sá sem ber mikið fax; gamalt hestsheiti. Hárið á þessari svífandi vofu, fornri útgáfu Misfara (#200), líkist vængjum.<br><strong>Goðafræði:</strong> Nafnið er myndað eins og nöfn frægra hesta í norrænni goðafræði, sem enda á -faxi. Í Snorra-Eddu dregur Skinfaxi daginn yfir himininn og lýsir loft og jörð með faxi sínu. Á Hrímfaxa ríður Nóttin, og af méldropum hans fellur dögg á jörðina á hverjum morgni. Gullfaxi var hestur jötunsins Hrungnis, sem keppti við Sleipni Óðins alla leið inn í Ásgarð.<br><strong>Vissir þú?</strong> Íslenskar flugvélar hafa heitið Gullfaxi og Sólfaxi."
+  }
+ },
+ {
+  "numer": 1004,
+  "fyrri": {
+   "lysing": "Glóðsíli er lítill fiskur úr dökkrauðum og gulum loga, og augun eru tvö pör af sveigðum, helgum perlum. Öfundin sem safnaðist í perlurnar varð að skrímslinu og klæddi sig eldi. Logarnir eru yfir 3000 stiga heitir og bræða grjót og sand í hraun sem hann syndir í eins og ekkert sé."
+  },
+  "nytt": {
+   "lysing": "Glóðsíli er lítill fiskur úr dökkrauðum og gulum loga, og augun eru tvö pör af sveigðum, helgum perlum. Öfundin sem safnaðist í perlurnar varð að skrímslinu og klæddi sig eldi. Logarnir eru yfir 3000 stiga heitir og bræða grjót og sand í hraun sem það syndir í eins og ekkert sé."
+  }
+ }
+]

@@ -15,7 +15,7 @@ final class Upgrade {
 
 	const OPTION  = 'vs_ordsifjar_data_version';
 	const LOCK    = 'vs_ordsifjar_upgrade_lock';
-	const VERSION = 11;
+	const VERSION = 12;
 
 	/** Generations 5-9 headings. Gen 4 already comes from the original page. */
 	const NEW_GENERATIONS = array(
@@ -76,6 +76,9 @@ final class Upgrade {
 		if ( ! empty( $r['vinnsla'] ) ) {
 			$parts[] = sprintf( '%d kynslóðir merktar „í vinnslu“', $r['vinnsla'] );
 		}
+		if ( ! empty( $r['stadfest'] ) ) {
+			$parts[] = sprintf( 'nöfn %d kynslóða merkt endanleg (tekið burt „í vinnslu“ og „óstaðfest“)', $r['stadfest'] );
+		}
 		if ( ! $parts ) {
 			return;
 		}
@@ -118,7 +121,7 @@ final class Upgrade {
 		if ( function_exists( 'set_time_limit' ) ) {
 			@set_time_limit( 300 ); // phpcs:ignore WordPress.PHP.NoSilencedErrors -- not allowed on some hosts.
 		}
-		$report = array( 'backup' => null, 'dashes' => 0, 'added' => 0, 'kynslodir' => 0, 'nofn_fyllt' => 0, 'nofn_drog' => 0, 'nofn_breytt' => 0, 'nofn_sleppt' => array(), 'vinnsla' => 0, 'texti_breytt' => 0, 'texti_sleppt' => array(), 'breytt' => 0, 'breytt_sleppt' => array() );
+		$report = array( 'backup' => null, 'dashes' => 0, 'added' => 0, 'kynslodir' => 0, 'nofn_fyllt' => 0, 'nofn_drog' => 0, 'nofn_breytt' => 0, 'nofn_sleppt' => array(), 'vinnsla' => 0, 'texti_breytt' => 0, 'texti_sleppt' => array(), 'breytt' => 0, 'breytt_sleppt' => array(), 'stadfest' => 0 );
 		if ( $from >= self::VERSION ) {
 			return $report; // Already up to date (e.g. the plugin was re-activated).
 		}
@@ -151,6 +154,9 @@ final class Upgrade {
 		}
 		for ( $v = max( 5, $from + 1 ); $v <= self::VERSION; $v++ ) {
 			self::later_version( $v, $report );
+		}
+		if ( $from < 12 ) {
+			self::names_final( $report );
 		}
 
 		update_option( 'vs_ordsifjar_last_upgrade', $report + array( 'time' => time() ), false );
@@ -253,6 +259,21 @@ final class Upgrade {
 			}
 		}
 		$report['breytt_sleppt'] = array_merge( $report['breytt_sleppt'], $plan['skipped'] );
+	}
+
+	/**
+	 * Data version 12: all names final (owner 2026-11-29). Generations 3-9 lose "í vinnslu" / "óstaðfest" in
+	 * their headings and the notes that said the names could change (Nofn::confirmed). The headings are not in
+	 * the CSV backup, so they are copied to the option vs_ordsifjar_kynslodir_fyrir_12 first.
+	 */
+	private static function names_final( array &$report ): void {
+		$before = Store::kynslodir();
+		$done   = Nofn::confirmed( $before );
+		if ( $done['changed'] ) {
+			add_option( 'vs_ordsifjar_kynslodir_fyrir_12', $before, '', false );
+			Store::save_kynslodir( $done['kynslodir'] );
+		}
+		$report['stadfest'] = $done['changed'];
 	}
 
 	/** Every Númer used by an entry, including drafts and the trash, so deleted ones are not re-added. */
