@@ -3,7 +3,7 @@ Contributors: sverrirs
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.6.6
+Stable tag: 1.6.7
 License: MIT
 
 Gagnvirkir hlutar vasaskrimsli.is.
@@ -13,6 +13,9 @@ Gagnvirkir hlutar vasaskrimsli.is.
 * Orðsifjafræði: blokk með leitanlegri töflu yfir uppruna nafna, ritill í stjórnborði (Orðsifjar) og CSV útflutningur/innflutningur.
 
 == Changelog ==
+
+= 1.6.7 =
+* Öll nöfn eru endanleg: „í vinnslu“ og „óstaðfest“ fara af kynslóðum 3 til 9, og 7 Þýðingar og 39 Lýsingar eru leiðréttar eftir lokalistanum. Texta sem þú hefur breytt sjálf(ur) er ekki breytt.
 
 = 1.6.6 =
 * Forsíða Auðlesið 27-X er nú eftir endanlegri kápu.
